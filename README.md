@@ -1,12 +1,12 @@
 # 🧠 Central de Skills Essenciais do Antigravity
 
-Repositório central unificado contendo **123 skills de elite**, com foco especial em **Design (taste, awesome-design-skills, impeccable, refactoring-ui), Segurança robusta, /deploy na Vercel, Pagamentos e Qualidade de Código**.
+Repositório central unificado contendo **130 skills de elite**, com foco especial em **Design (taste, awesome-design-skills, impeccable, refactoring-ui), Economia de Tokens (caveman, token-budget-advisor, context-mode), Segurança robusta, /deploy na Vercel, Pagamentos e Qualidade de Código**.
 
 ---
 
 ## 🎯 Destaques do Ecossistema
 
-Este repositório foi calibrado para entregar a máxima potência produtiva mantendo o consumo de tokens de metadados em **~8.400 tokens** (~38% do limite de ~22.000 tokens do sistema), evitando estouros de contexto e descartes de skills pelo Antigravity.
+Este repositório foi calibrado para entregar a máxima potência produtiva mantendo o consumo de tokens de metadados em **~8.800 tokens** (~40% do limite de ~22.000 tokens do sistema), evitando estouros de contexto e descartes de skills pelo Antigravity.
 
 ### 🌟 Pilares Principais:
 1. **🎨 Designer, UI/UX & Art Direction (11 skills)**:
