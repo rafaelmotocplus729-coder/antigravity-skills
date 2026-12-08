@@ -1,8 +1,8 @@
 {
   "name": "antigravity-skills",
   "displayName": "Antigravity Essential Skills",
-  "version": "1.2.0",
-  "description": "Central unificada de 130 skills de elite: Design (taste, awesome-design-skills, impeccable, refactoring-ui), Economia de Tokens (caveman, token-budget-advisor, context-mode), Seguranca, /deploy na Vercel, Pagamentos e Engenharia de Codigo.",
+  "version": "1.3.0",
+  "description": "Central unificada de 134 skills de elite: Design (taste, awesome-design-skills, impeccable, refactoring-ui), Economia de Tokens (caveman, token-budget-advisor, context-mode), Seguranca, /deploy na Vercel, Pagamentos e Engenharia de Codigo.",
   "author": {
     "name": "rafaelmotocplus729-coder",
     "url": "https://github.com/rafaelmotocplus729-coder"
